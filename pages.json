@@ -1,0 +1,29 @@
+{
+	"pages": [{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/chaosansi/chaosansi",
+			"style": {
+				"navigationBarTitleText": "打答"
+			}
+		}
+	],
+	// "easycom": {
+	// 	"autoscan": true,
+	// 	"custom": {
+	// 		"^u-(.*)": "vk-uview-ui/components/u-$1/u-$1.vue"
+	// 	}
+	// },
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationStyle": "custom",
+		"navigationBarTitleText": "打答",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
